@@ -46,5 +46,8 @@ The application correctly displays weather information and handles invalid searc
 #Responsible AI
 This application uses publicly available weather information and does not use customer data, employee data, private API keys, or confidential information.
 
+#App Link
+https://weather-intelligence-app-6f8.pages.dev/
+
 ##Author
 Kavin Nuval Pozhilan
