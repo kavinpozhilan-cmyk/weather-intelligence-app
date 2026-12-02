@@ -1,0 +1,6 @@
+{
+  "name": "Atmosphere — Weather Intelligence",
+  "description": "Real-time weather intelligence dashboard featuring global city search, current observations, 7-day forecasts, interactive temperature trend charts, and actionable weather recommendations powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
